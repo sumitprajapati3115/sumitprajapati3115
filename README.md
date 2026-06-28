@@ -1,6 +1,25 @@
 # 💫 About Me:
-👨‍💻 Aspiring Full-Stack Developer | HTML, CSS, JS, C#, .NET, Python & Django  <br>📂 Built 🌐 school websites, 📝 admission forms, 📊 interactive Excel tools & 🤖 AI projects  <br>🚀 Passionate about coding, web development, Python & AI experiments | Always learning 💡
 
+👋 Hi, I'm Sumit Prajapati
+
+💼 Full-Stack Web Developer passionate about building scalable and user-friendly web applications.
+
+🔹 Tech Stack:
+HTML5 • CSS3 • JavaScript • Bootstrap • PHP • Python • Django • React.js • Node.js • MySQL • MongoDB
+
+🔹 Projects:
+🌐 Dynamic School, College & Pharmacy Websites
+🏫 ERP School Management System
+💼 CRM System
+💰 Billing Software
+🏨 Resort Management System
+🌳 Binary MLM Software
+📊 Admin Dashboard & Management Panels
+
+🔹 Tools & Platforms:
+Git • GitHub • Postman • EmailJS • Render • Vercel
+
+🚀 I enjoy solving real-world problems through technology and continuously learning modern web development practices.
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Sumitprajapati2005) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr_sumit_gzp) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sumit-prajapati-06841a37a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumitprajapati3115@gmail.com) 
